@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>راه های ارتباطی</title>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      background: #0b1220;
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+      padding-top: 40px;
+      transition: 0.3s;
+    }
+
+    body.light {
+      background: #f1f5f9;
+      color: #111;
+    }
+
+    img {
+      width: 110px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 3px solid #1f2937;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+
+      margin: 12px auto;
+      width: 260px;
+      padding: 14px;
+
+      color: white;
+      text-decoration: none;
+      border-radius: 14px;
+
+      font-size: 15px;
+      font-weight: 500;
+
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    i {
+      font-size: 18px;
+    }
+
+    /* Themes */
+    .instagram {
+      background: linear-gradient(45deg, #f09433, #dc2743);
+    }
+
+    .whatsapp {
+      background: linear-gradient(45deg, #25d366, #128c7e);
+    }
+
+    .telegram {
+      background: linear-gradient(45deg, #0088cc, #00aaff);
+    }
+
+    .rubika {
+      background: linear-gradient(45deg, #6a00f4, #a100ff);
+    }
+
+    .eitaa {
+      background: linear-gradient(45deg, #4b5563, #111827);
+    }
+
+    /* Theme button */
+    .theme-btn {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #1e293b;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Theme Button -->
+<button class="theme-btn" onclick="toggleTheme()">تغییر حالت 🌙</button>
+
+<!-- Divider -->
+<div style="display:flex;align-items:center;justify-content:center;margin:20px;">
+  <div style="flex:1;height:1px;background:#444;"></div>
+  <span style="margin:0 10px;">سامانه های نظارتی و امنیتی</span>
+  <div style="flex:1;height:1px;background:#444;"></div>
+</div>
+
+<img src="https://cdn.imgurl.ir/uploads/n83452_IMG__.png">
+
+<h2>ارتباط با ما</h2>
+
+<a class="btn instagram" href="https://instagram.com/Mersad_Support_24">
+  <i class="fa-brands fa-instagram"></i> اینستاگرام
+</a>
+
+<a class="btn rubika" href="https://rubika.ir/Mersad_Support_24">
+  <i class="fa-solid fa-comments"></i> روبیکا
+</a>
+
+<a class="btn eitaa" href="https://eitaa.com/Mersad_Support_24">
+  <i class="fa-solid fa-paper-plane"></i> ایتا
+</a>
+
+<a class="btn whatsapp" href="https://wa.me/989180066313">
+  <i class="fa-brands fa-whatsapp"></i> واتساپ
+</a>
+
+<a class="btn telegram" href="https://t.me/Mersad_Support_24">
+  <i class="fa-brands fa-telegram"></i> تلگرام
+</a>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
